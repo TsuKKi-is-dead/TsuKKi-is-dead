@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Mohit Pradhan 👋
 
 B.Tech CS @ NIST University | Remote Sensing × AI/ML | Final Year
